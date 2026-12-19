@@ -1,0 +1,82 @@
+# Android and Gradle build outputs
+.gradle/
+.gradle/**
+.kotlin/
+**/.kotlin/
+/.artifacts/
+**/build/
+build/
+captures/
+**/captures/
+.cxx/
+**/.cxx/
+.externalNativeBuild/
+**/.externalNativeBuild/
+/release_output/
+**/release/
+app/release/
+
+# Android compiled artifacts
+*.apk
+*.aab
+*.ap_
+*.dex
+*.dm
+
+# Android Studio and IntelliJ metadata
+*.iml
+.idea/
+.DS_Store
+
+# Local SDK and machine-specific configuration
+local.properties
+**/local.properties
+
+# Signing and certificate material
+*.jks
+*.keystore
+*.p12
+*.pfx
+key.properties
+**/key.properties
+keystore.properties
+**/keystore.properties
+*.pem
+*.cer
+*.crt
+*.der
+
+# Local Gradle overrides and secrets
+gradle.properties.local
+**/gradle.properties.local
+gradle/gradle-daemon-jvm.properties
+**/gradle-daemon-jvm.properties
+*.properties.local
+**/*.properties.local
+local-gradle.properties
+**/local-gradle.properties
+secrets.properties
+**/secrets.properties
+secret.properties
+**/secret.properties
+
+# Environment and service configuration secrets
+.env
+.env.*
+*.env
+*.env.*
+!.env.example
+!.env.template
+google-services.json
+**/google-services.json
+google-services.json.*
+**/google-services.json.*
+google-services-*.json
+**/google-services-*.json
+
+# Signing certificate fingerprints and SHA-1 dumps
+*.sha1
+*sha1*.txt
+*SHA1*.txt
+*certificate*.txt
+*signing-report*.txt
